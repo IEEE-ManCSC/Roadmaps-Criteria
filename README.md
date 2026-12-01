@@ -1,5 +1,4 @@
-![IEEE ManCSC](/images/IEEE_ManCSC.png)
-
+<img src="images/IEEE%20ManCSC.png" alt="IEEE ManCSC">
 #  **Roadmap's Criteria | IEEE Mansoura Computer Sociiety Chapter (2023)**
 
 A Roadmap is a valuable tool for students as it aims for setting a specific and well-organized plan to study a specific track. In order to ensure roadmap's effectiveness, we have set a set of criteria that we will explain in this document. 
