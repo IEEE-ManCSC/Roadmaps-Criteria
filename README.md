@@ -1,18 +1,18 @@
 <img src="images/IEEE%20ManCSC.png" alt="IEEE ManCSC">
-#  **Roadmap's Criteria | IEEE Mansoura Computer Sociiety Chapter (2023)**
+# Roadmap Development Criteria | IEEE Mansoura Computer Society Chapter
 
-A Roadmap is a valuable tool for students as it aims for setting a specific and well-organized plan to study a specific track. In order to ensure roadmap's effectiveness, we have set a set of criteria that we will explain in this document. 
+A roadmap is a structured learning plan that helps students develop the knowledge and skills required for a specific technical track or career path.
 
+At IEEE Mansoura Computer Society Chapter, we aim to provide students with well-organized, practical, and effective learning roadmaps that support their technical development and prepare them for the demands of the job market.
+
+To ensure the quality and effectiveness of our roadmaps, we have established a set of criteria that guide their development, evaluation, and continuous improvement.
+
+An effective roadmap should account for learners' different skill levels, provide realistic timelines for completing milestones, and allow for regular review and updates to reflect changes in the field.
 <br/>
-<br/>
 
 
-These criteria should include a thorough assessment of the student's academic strengths and weaknesses, a realistic timeline for completing coursework, and a flexible plan for regular review and updates. 
+## Why Should We Follow These Criteria?
 
-<br/>
-
-## **Why should we follow these criteria?**
----
 <br/>
 <div style="display: flex;align-items:center;">
   <div><img src="./images/criteria-cover.jpg" width="100%"/></div>
@@ -25,35 +25,41 @@ By following these criteria, an expert can create a roadmap that serves as:
 - A clear plan that helps you accommodate unexpected changes or challenges that may arise throughout the learning journey. 
 - A well-designed study roadmap, so that students can stay on track, remain focused, and achieve their goals.
 
-## **What are the Roadmap Criteria?**
+## What are the Roadmap Criteria?
 ---
-In IEEE Mansoura Computer Society Chapter, we follow 11 Criteria in our roadmaps:
+At IEEE Mansoura Computer Society Chapter, we follow 11 Criteria in our roadmaps:
 
 
 <div style="display: flex;align-items:center;">
   <div style="padding:20px"><img src="./images/job.png" width="75px"></div>
   <div style="flex: 1;">
   
-### **1. Based on specific on-demand position**
+### **1. Aligned with an In-Demand Job Role**
   </div>
 </div>
 
-The purpose of the roadmap is to qualify for a specific job title that is required in the current job market.
+The roadmap should be designed to help learners develop the knowledge and skills required for a specific, in-demand job role.
+
+<table>
+  <tr>
+    <td><img src="images/job.png" width="75" alt="Job role"></td>
+    <td><h3>1. Aligned with an In-Demand Job Role</h3></td>
+  </tr>
+</table>
 
 <div style="display: flex;align-items:center;">
   <div style="padding:20px"><img src="./images/milestones.png" width="75px"></div>
   <div style="flex: 1;">
   
-  ### **2. Based on Milestones, & each milestone is goal-based**
+  ### **2. Divided into Goal-Oriented Milestones**
   </div>
-</div>
-The roadmap is divided into multiple parts, where each part (milestone) has a specific timeline, a set of materials to be studied, a set of tasks for each fundamental point, and a goal that helps achieve the committee's main objective.
+</div>The roadmap is divided into milestones, each with a defined timeline, learning materials, practical tasks, and a clear objective that contributes to the overall learning goal.
 
 <div style="display: flex;align-items:center;">
   <div style="padding:20px"><img src="./images/timeline.png" width="75px"></div>
   <div style="flex: 1;">
   
-### **3. Timeline-based**
+### **3. Includes a Clear Timeline**
 
   </div>
 </div>
@@ -73,7 +79,7 @@ After each part in the plan - a week or more or less, as determined by the leade
   <div style="padding:20px"><img src="./images/balance.png" width="75px"></div>
   <div style="flex: 1;">
   
-### **5. Balance between the theory and the practical aspects**
+### **5. Balances Theory and Practice**
 
   </div>
 </div>
@@ -83,7 +89,7 @@ Balancing between the theoretical and practical aspects in the roadmap.
   <div style="padding:20px"><img src="./images/updated.png" width="75px"></div>
   <div style="flex: 1;">
   
-### **6. Up to date**
+### **6. Regularly Updated**
 
   </div>
 </div>
@@ -93,17 +99,17 @@ The roadmap should include the latest updates in the job market related to the f
   <div style="padding:20px"><img src="./images/effort.png" width="75px"></div>
   <div style="flex: 1;">
   
-### **7. Need normal amount of time & effort**
+### **7. Requires a Realistic Amount of Time and Effort**
 
   </div>
 </div>
-Studying the roadmap according to the designated timeline requires an average amount of effort and time for an individual with average capabilities, such that it does not cause pressure or laziness for the person.
+The roadmap should require a realistic amount of time and effort, taking into account the learner's existing knowledge and other academic or personal commitments. Its workload should be challenging but manageable, without creating unnecessary pressure.
 
 <div style="display: flex;align-items:center;">
   <div style="padding:20px"><img src="./images/project.png" width="75px"></div>
   <div style="flex: 1;">
   
-### **8. Project-based**
+### **8. Includes Practical Projects**
 
   </div>
 </div>
@@ -113,7 +119,7 @@ There should be a project after each milestone to ensure familiarity with the co
   <div style="padding:20px"><img src="./images/resources.png" width="75px"></div>
   <div style="flex: 1;">
   
-### **9. Contains main resources, and secondary ones for any other cases**
+### **9. Includes Primary and Supplementary Resources**
 
   </div>
 </div>
@@ -123,17 +129,16 @@ It should contain primary sources for studying that will be followed within each
   <div style="padding:20px"><img src="./images/legal.png" width="75px"></div>
   <div style="flex: 1;">
   
-### **10. All the resources are free and legal to use**
+### **10. Uses Free and Legally Accessible Resources**
 
   </div>
 </div>
-All sources for the content and tasks required in the roadmap must be used legally and entirely free to avoid any legal or religious doubts.
-
+All learning materials, tools, and resources included in the roadmap should be freely accessible and used in accordance with their licensing terms.
 <div style="display: flex;align-items:center;">
   <div style="padding:20px"><img src="./images/user-friendly.png" width="75px"></div>
   <div style="flex: 1;">
   
-### **11. Easy to navigate through all weeks, content & tasks**
+### **11. Easy to Navigate and Follow**
 
   </div>
 </div>
@@ -149,7 +154,7 @@ It should be organized and structured in a way that facilitates the learner's na
 
 ## **Contacts**
 ---
-- [csc.ieeemansb.org](csc.ieeemansb.org)
+-[IEEE ManCSC Website](https://csc.ieeemansb.org)
 - [FaceBook](https://www.facebook.com/ieeemancsc)
 - [LinkedIn](https://www.linkedin.com/company/ieeemancsc/)
 - [YouTube](https://www.youtube.com/channel/UCqXBZM5eGl7fs1Vzwvlc8CQ)
