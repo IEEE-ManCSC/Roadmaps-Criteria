@@ -1,4 +1,4 @@
-![IEEE ManCSC](/images/ieee_mancsc.jpg)
+![IEEE ManCSC](/images/IEEE ManCSC.png)
 
 #  **Roadmap's Criteria | IEEE Mansoura Computer Sociiety Chapter (2023)**
 
