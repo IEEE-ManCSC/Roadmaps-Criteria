@@ -1,7 +1,7 @@
-<img src="images/IEEE%20ManCSC.png" alt="IEEE ManCSC">
 # Roadmap Development Criteria | IEEE Mansoura Computer Society Chapter
-
 A roadmap is a structured learning plan that helps students develop the knowledge and skills required for a specific technical track or career path.
+
+<img src="images/IEEE%20ManCSC.png" alt="IEEE ManCSC">
 
 At IEEE Mansoura Computer Society Chapter, we aim to provide students with well-organized, practical, and effective learning roadmaps that support their technical development and prepare them for the demands of the job market.
 
@@ -33,116 +33,23 @@ At IEEE Mansoura Computer Society Chapter, we follow 11 Criteria in our roadmaps
 <div style="display: flex;align-items:center;">
   <div style="padding:20px"><img src="./images/job.png" width="75px"></div>
   <div style="flex: 1;">
-  
-### **1. Aligned with an In-Demand Job Role**
-  </div>
-</div>
+## What Are the Roadmap Criteria?
 
-The roadmap should be designed to help learners develop the knowledge and skills required for a specific, in-demand job role.
+At IEEE Mansoura Computer Society Chapter, we follow 11 criteria in developing our roadmaps:
 
-<table>
-  <tr>
-    <td><img src="images/job.png" width="75" alt="Job role"></td>
-    <td><h3>1. Aligned with an In-Demand Job Role</h3></td>
-  </tr>
-</table>
-
-<div style="display: flex;align-items:center;">
-  <div style="padding:20px"><img src="./images/milestones.png" width="75px"></div>
-  <div style="flex: 1;">
-  
-  ### **2. Divided into Goal-Oriented Milestones**
-  </div>
-</div>The roadmap is divided into milestones, each with a defined timeline, learning materials, practical tasks, and a clear objective that contributes to the overall learning goal.
-
-<div style="display: flex;align-items:center;">
-  <div style="padding:20px"><img src="./images/timeline.png" width="75px"></div>
-  <div style="flex: 1;">
-  
-### **3. Includes a Clear Timeline**
-
-  </div>
-</div>
-There is an explicit timeline that clarifies the average time needed for each part in a semi-detailed manner.
-
-<div style="display: flex;align-items:center;">
-  <div style="padding:20px"><img src="./images/task-list.png" width="75px"></div>
-  <div style="flex: 1;">
-  
-### **4. Tasks & Progress**
-
-  </div>
-</div>
-After each part in the plan - a week or more or less, as determined by the leader - there are tasks or projects that measure their success in understanding the content and their progress in the roadmap.
-
-<div style="display: flex;align-items:center;">
-  <div style="padding:20px"><img src="./images/balance.png" width="75px"></div>
-  <div style="flex: 1;">
-  
-### **5. Balances Theory and Practice**
-
-  </div>
-</div>
-Balancing between the theoretical and practical aspects in the roadmap.
-
-<div style="display: flex;align-items:center;">
-  <div style="padding:20px"><img src="./images/updated.png" width="75px"></div>
-  <div style="flex: 1;">
-  
-### **6. Regularly Updated**
-
-  </div>
-</div>
-The roadmap should include the latest updates in the job market related to the field.
-
-<div style="display: flex;align-items:center;">
-  <div style="padding:20px"><img src="./images/effort.png" width="75px"></div>
-  <div style="flex: 1;">
-  
-### **7. Requires a Realistic Amount of Time and Effort**
-
-  </div>
-</div>
-The roadmap should require a realistic amount of time and effort, taking into account the learner's existing knowledge and other academic or personal commitments. Its workload should be challenging but manageable, without creating unnecessary pressure.
-
-<div style="display: flex;align-items:center;">
-  <div style="padding:20px"><img src="./images/project.png" width="75px"></div>
-  <div style="flex: 1;">
-  
-### **8. Includes Practical Projects**
-
-  </div>
-</div>
-There should be a project after each milestone to ensure familiarity with the content of the milestone.
-
-<div style="display: flex;align-items:center;">
-  <div style="padding:20px"><img src="./images/resources.png" width="75px"></div>
-  <div style="flex: 1;">
-  
-### **9. Includes Primary and Supplementary Resources**
-
-  </div>
-</div>
-It should contain primary sources for studying that will be followed within each committee, as well as additional sources in case of difficulty in understanding the primary source or for any other reason.
-
-<div style="display: flex;align-items:center;">
-  <div style="padding:20px"><img src="./images/legal.png" width="75px"></div>
-  <div style="flex: 1;">
-  
-### **10. Uses Free and Legally Accessible Resources**
-
-  </div>
-</div>
-All learning materials, tools, and resources included in the roadmap should be freely accessible and used in accordance with their licensing terms.
-<div style="display: flex;align-items:center;">
-  <div style="padding:20px"><img src="./images/user-friendly.png" width="75px"></div>
-  <div style="flex: 1;">
-  
-### **11. Easy to Navigate and Follow**
-
-  </div>
-</div>
-It should be organized and structured in a way that facilitates the learner's navigation through all weeks, content, tasks, and projects. The goal of each week should be clear and explicitly stated.
+| # | Criterion | Description |
+|---|---|---|
+| 1 | <img src="images/job.png" width="50" alt="Job role"> **Aligned with an In-Demand Job Role** | The roadmap should help learners develop the knowledge and skills required for a specific, in-demand job role. |
+| 2 | <img src="images/milestones.png" width="50" alt="Milestones"> **Divided into Goal-Oriented Milestones** | The roadmap is divided into milestones, each with a defined timeline, learning materials, practical tasks, and a clear objective that contributes to the overall learning goal. |
+| 3 | <img src="images/timeline.png" width="50" alt="Timeline"> **Includes a Clear Timeline** | The roadmap should provide a clear timeline that estimates the time required to complete each milestone and its associated learning activities. |
+| 4 | <img src="images/task-list.png" width="50" alt="Tasks and progress"> **Includes Tasks and Progress Tracking** | Each milestone should include tasks or projects that help learners assess their understanding of the material and track their progress throughout the roadmap. |
+| 5 | <img src="images/balance.png" width="50" alt="Theory and practice"> **Balances Theory and Practice** | The roadmap should balance theoretical concepts with practical activities to help learners apply what they have learned. |
+| 6 | <img src="images/updated.png" width="50" alt="Updates"> **Regularly Updated** | The roadmap should be reviewed and updated regularly to reflect changes in the field, current industry practices, and job market requirements. |
+| 7 | <img src="images/effort.png" width="50" alt="Time and effort"> **Requires a Realistic Amount of Time and Effort** | The roadmap should require a realistic amount of time and effort, taking into account learners' existing knowledge and other academic or personal commitments. Its workload should be challenging but manageable. |
+| 8 | <img src="images/project.png" width="50" alt="Projects"> **Includes Practical Projects** | Each milestone should include a practical project that allows learners to apply the concepts and skills they have acquired. |
+| 9 | <img src="images/resources.png" width="50" alt="Learning resources"> **Includes Primary and Supplementary Resources** | The roadmap should provide primary learning resources to be followed within each committee, as well as supplementary resources to help learners overcome difficulties or explore topics further. |
+| 10 | <img src="images/legal.png" width="50" alt="Free and legal resources"> **Uses Free and Legally Accessible Resources** | All learning materials, tools, and resources included in the roadmap should be freely accessible and used in accordance with their licensing terms. |
+| 11 | <img src="images/user-friendly.png" width="50" alt="Navigation"> **Easy to Navigate and Follow** | The roadmap should be organized and structured to facilitate navigation through weeks, learning materials, tasks, and projects. Each week's goal should be clearly stated. |
 
 ## **Roadmap Template**
 ---
