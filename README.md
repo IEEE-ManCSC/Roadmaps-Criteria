@@ -38,7 +38,7 @@ These roadmaps represent an essential part of IEEE ManCSC's technical identity a
 At IEEE Mansoura Computer Society Chapter, we follow 11 criteria in developing our roadmaps:
 
 | # | Criterion | Description |
-|---|---|---|---|
+|---|---|---|
 | 1 | <img src="images/job.png" width="50" alt="Job role"> | **Aligned with an In-Demand Job Role** | The roadmap should help learners develop the knowledge and skills required for a specific, in-demand job role. |
 | 2 | <img src="images/milestones.png" width="50" alt="Milestones"> | **Divided into Goal-Oriented Milestones** | The roadmap is divided into milestones, each with a defined timeline, learning materials, practical tasks, and a clear objective that contributes to the overall learning goal. |
 | 3 | <img src="images/timeline.png" width="50" alt="Timeline"> | **Includes a Clear Timeline** | The roadmap should provide a clear timeline that estimates the time required to complete each milestone and its associated learning activities. |
