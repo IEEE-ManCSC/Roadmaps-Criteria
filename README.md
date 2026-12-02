@@ -53,8 +53,6 @@ At IEEE Mansoura Computer Society Chapter, we follow 11 criteria in developing o
 
 ## **Contacts**
 ---
-## Contacts
-
 <p align="center">
   <a href="https://computer.mansoura.ieee.org">
     <img src="https://img.shields.io/badge/Website-IEEE%20ManCSC-blue?style=for-the-badge&logo=googlechrome&logoColor=white" alt="IEEE ManCSC Website">
