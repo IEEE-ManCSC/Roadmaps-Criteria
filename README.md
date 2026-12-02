@@ -25,15 +25,14 @@ By following these criteria, an expert can create a roadmap that serves as:
 - A clear plan that helps you accommodate unexpected changes or challenges that may arise throughout the learning journey. 
 - A well-designed study roadmap, so that students can stay on track, remain focused, and achieve their goals.
 
+## Governance and Responsibility
+
+The development and maintenance of IEEE ManCSC roadmaps are organized by the respective Committee Heads and Vice Heads under the supervision of the Chapter Board. The Chapter Chair is responsible for reviewing all updates and changes made to the roadmaps to ensure their quality, consistency, and alignment with the chapter's technical direction.
+
+These roadmaps represent an essential part of IEEE ManCSC's technical identity and its reputation within the community. Therefore, the criteria outlined in this document serve as a common standard for maintaining the quality, credibility, and consistency of our technical resources, ensuring that our roadmaps reflect the chapter's commitment to providing valuable and reliable learning experiences.
+
 ## What are the Roadmap Criteria?
 ---
-At IEEE Mansoura Computer Society Chapter, we follow 11 Criteria in our roadmaps:
-
-
-<div style="display: flex;align-items:center;">
-  <div style="padding:20px"><img src="./images/job.png" width="75px"></div>
-  <div style="flex: 1;">
-## What Are the Roadmap Criteria?
 
 At IEEE Mansoura Computer Society Chapter, we follow 11 criteria in developing our roadmaps:
 
@@ -60,9 +59,22 @@ At IEEE Mansoura Computer Society Chapter, we follow 11 criteria in developing o
 > Check our roadmaps from [here](https://github.com/IEEE-ManCSC/Computer-Science-Tracks-Roadmaps).
 
 ## **Contacts**
----
--[IEEE ManCSC Website](https://csc.ieeemansb.org)
-- [FaceBook](https://www.facebook.com/ieeemancsc)
-- [LinkedIn](https://www.linkedin.com/company/ieeemancsc/)
-- [YouTube](https://www.youtube.com/channel/UCqXBZM5eGl7fs1Vzwvlc8CQ)
-- Gmail : ieeemancsc@gmail.com
+---## Contacts
+
+<p align="center">
+  <a href="https://computer.mansoura.ieee.org">
+    <img src="https://img.shields.io/badge/Website-IEEE%20ManCSC-blue?style=for-the-badge&logo=googlechrome&logoColor=white" alt="IEEE ManCSC Website">
+  </a>
+  <a href="https://www.facebook.com/ieeemancsc">
+    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook">
+  </a>
+  <a href="https://www.linkedin.com/company/ieeemancsc/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  <a href="https://www.youtube.com/channel/UCqXBZM5eGl7fs1Vzwvlc8CQ">
+    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube">
+  </a>
+  <a href="mailto:ieeemancsc@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
+  </a>
+</p>
