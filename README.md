@@ -16,7 +16,7 @@ An effective roadmap should account for learners' different skill levels, provid
 
 <br/>
 <div style="display: flex;align-items:center;">
-  <div><img src="./Inclusion-criteria-scaled.jpg" width="100%"/></div>
+  <div><img src="./images/Inclusion-criteria-scaled.jpg" width="100%"/></div>
 </div>
 <br/>
 
