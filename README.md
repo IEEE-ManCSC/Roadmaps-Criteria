@@ -52,7 +52,7 @@ At IEEE Mansoura Computer Society Chapter, we follow 11 criteria in developing o
 | 11 | <img src="images/user-friendly.png" width="50" alt="Navigation"> **Easy to Navigate and Follow** | The roadmap should be organized and structured to facilitate navigation through weeks, learning materials, tasks, and projects. Each week's goal should be clearly stated. |
 
 ## **Contacts**
----
+
 <p align="center">
   <a href="https://computer.mansoura.ieee.org">
     <img src="https://img.shields.io/badge/Website-IEEE%20ManCSC-blue?style=for-the-badge&logo=googlechrome&logoColor=white" alt="IEEE ManCSC Website">
