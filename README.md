@@ -1,7 +1,7 @@
 # Roadmap Development Criteria | IEEE Mansoura Computer Society Chapter
 A roadmap is a structured learning plan that helps students develop the knowledge and skills required for a specific technical track or career path.
 
-<img src="images/IEEE%20ManCSC.png" alt="IEEE ManCSC">
+<img src="images/IEEE%20Mansoura%20Computer%20Society%20Banner.png" alt="IEEE Mansoura Computer Society Banner">
 
 At IEEE Mansoura Computer Society Chapter, we aim to provide students with well-organized, practical, and effective learning roadmaps that support their technical development and prepare them for the demands of the job market.
 
