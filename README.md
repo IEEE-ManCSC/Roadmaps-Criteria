@@ -1,4 +1,5 @@
 # Roadmap Development Criteria | IEEE Mansoura Computer Society Chapter
+
 At IEEE Mansoura Computer Society Chapter, we aim to provide students with well-organized, practical, and effective learning roadmaps that support their technical development and prepare them for the demands of the job market.
 
 <img src="images/IEEE%20Computer%20Society%20Banner.png" alt="IEEE Mansoura Computer Society Banner">
@@ -33,7 +34,6 @@ The development and maintenance of IEEE ManCSC roadmaps are organized by the res
 These roadmaps represent an essential part of IEEE ManCSC's technical identity and its reputation within the community. Therefore, the criteria outlined in this document serve as a common standard for maintaining the quality, credibility, and consistency of our technical resources, ensuring that our roadmaps reflect the chapter's commitment to providing valuable and reliable learning experiences.
 
 ## What are the Roadmap Criteria?
----
 
 At IEEE Mansoura Computer Society Chapter, we follow 11 criteria in developing our roadmaps:
 
@@ -51,7 +51,7 @@ At IEEE Mansoura Computer Society Chapter, we follow 11 criteria in developing o
 | 10 | <img src="images/legal.png" width="50" alt="Free and legal resources"> **Uses Free and Legally Accessible Resources** | All learning materials, tools, and resources included in the roadmap should be freely accessible and used in accordance with their licensing terms. |
 | 11 | <img src="images/user-friendly.png" width="50" alt="Navigation"> **Easy to Navigate and Follow** | The roadmap should be organized and structured to facilitate navigation through weeks, learning materials, tasks, and projects. Each week's goal should be clearly stated. |
 
-## **Contacts**
+## **Contacts us:**
 
 <p align="center">
   <a href="https://computer.mansoura.ieee.org">
