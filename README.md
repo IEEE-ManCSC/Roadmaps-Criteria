@@ -50,16 +50,9 @@ At IEEE Mansoura Computer Society Chapter, we follow 11 criteria in developing o
 | 10 | <img src="images/legal.png" width="50" alt="Free and legal resources"> **Uses Free and Legally Accessible Resources** | All learning materials, tools, and resources included in the roadmap should be freely accessible and used in accordance with their licensing terms. |
 | 11 | <img src="images/user-friendly.png" width="50" alt="Navigation"> **Easy to Navigate and Follow** | The roadmap should be organized and structured to facilitate navigation through weeks, learning materials, tasks, and projects. Each week's goal should be clearly stated. |
 
-## **Roadmap Template**
----
-> We have created a template that applys these criteria in a practical example that any expert can follow to create a well-organized project-based roadmap for learning a specific track<br>Check the template from [here]().
-
-## **IEEE ManCSC Roadmaps**
----
-> Check our roadmaps from [here](https://github.com/IEEE-ManCSC/Computer-Science-Tracks-Roadmaps).
-
 ## **Contacts**
----## Contacts
+---
+## Contacts
 
 <p align="center">
   <a href="https://computer.mansoura.ieee.org">
