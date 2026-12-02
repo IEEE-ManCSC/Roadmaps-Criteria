@@ -5,6 +5,7 @@ At IEEE Mansoura Computer Society Chapter, we aim to provide students with well-
 
 
 To ensure the quality and effectiveness of our roadmaps, we have established a set of criteria that guide their development, evaluation, and continuous improvement.
+
 A roadmap is a structured learning plan that helps students develop the knowledge and skills required for a specific technical track or career path.
 
 An effective roadmap should account for learners' different skill levels, provide realistic timelines for completing milestones, and allow for regular review and updates to reflect changes in the field.
